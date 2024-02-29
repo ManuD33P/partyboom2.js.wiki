@@ -3,14 +3,14 @@
 ## Paso 1: Descargar el script 📥
    - [Descarga el script](https://github.com/ManuD33P/partyboom2.js) desde el siguiente enlace.
 
-  
-![Captura de pantalla 2024-02-29 094352](https://github.com/ManuD33P/partyboom2.js/assets/116045677/f2396964-7e43-4418-a82c-26fc310f7bae)
+ 
+![Captura de pantalla 2024-02-29 094352](https://github.com/ManuD33P/partyboom2.js/assets/116045677/1356acd6-71c7-4575-954c-115a43374e1c)
 
 
 ## Paso 2: Descomprimir el archivo 📦
    - Descomprime el archivo descargado en tu sistema.
 
-![Captura de pantalla 2024-02-29 094545](https://github.com/ManuD33P/partyboom2.js/assets/116045677/d350e6fd-793c-4076-a7de-9c9d457bc597)
+![Captura de pantalla 2024-02-29 094545](https://github.com/ManuD33P/partyboom2.js/assets/116045677/6b596e23-4980-4f54-9333-cab85e9d80ab)
 
 
 ## Paso 3: Cambiar nombre del archivo 🔄
